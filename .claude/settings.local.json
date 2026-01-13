@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(tree:*)",
+      "Bash(dir:*)",
+      "Bash(pnpm build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 20 pnpm dev:*)",
+      "Bash(gh auth:*)",
+      "Bash(where:*)",
+      "Bash(git add:*)",
+      "Bash(npx vercel:*)"
+    ]
+  }
+}
